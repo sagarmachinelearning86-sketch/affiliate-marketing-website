@@ -1,0 +1,185 @@
+[
+  {
+    "slug": "evaluate-ai-writing-tools",
+    "title": "How to Evaluate AI Writing Tools",
+    "description": "A practical checklist for comparing AI writing assistants by features, limits, pricing and privacy before you subscribe.",
+    "date": "2026-12-27",
+    "intro": "AI writing tools can help with drafting, rewriting, proofreading and summarising. The right choice depends on what you write, how often you write and how much you are willing to spend. Use this checklist before choosing a plan.",
+    "sections": [
+      {
+        "heading": "1. Define the job you want done",
+        "paragraphs": ["Separate drafting from polishing. A general AI assistant is usually better for brainstorming and long drafts, while a proofreading tool focuses on grammar, tone and clarity. Listing your top three tasks makes comparisons much easier."],
+        "bullets": ["Drafting emails, articles or study notes", "Rewriting and tone adjustment", "Grammar and plagiarism checks"]
+      },
+      {
+        "heading": "2. Check free limits and real usage",
+        "paragraphs": ["Most tools publish a free tier, but limits often apply to messages, uploads, AI prompts or features. Read the official usage limits and estimate how many times you would actually use the tool in a week before paying."],
+        "bullets": ["Message or prompt limits per day or month", "File upload and word-count limits", "Which features are paid-only"]
+      },
+      {
+        "heading": "3. Compare pricing in your currency",
+        "paragraphs": ["Prices can be shown in USD or local currency depending on your region, and tax may be added at checkout. Annual plans usually cost less per month but commit you for a year. Always verify the price on the official pricing page on the day you decide."],
+        "bullets": ["Monthly versus annual billing", "Per-seat costs for teams", "Local payment methods and currency conversion fees"]
+      },
+      {
+        "heading": "4. Review privacy and data settings",
+        "paragraphs": ["Read the provider's privacy information before uploading sensitive documents. Look for clear statements about whether your content is used for model training and whether you can opt out."],
+        "bullets": ["Opt-out of model training where offered", "Data retention controls", "Avoid pasting confidential personal or business data"]
+      },
+      {
+        "heading": "5. Test with your own examples",
+        "paragraphs": ["Use the free tier to try the exact kind of writing you do. Compare accuracy, tone control and how much editing the output still needs. A tool that saves you time on real tasks matters more than a feature list."]
+      }
+    ],
+    "related_products": ["chatgpt", "claude", "grammarly"],
+    "related_comparisons": ["chatgpt-vs-claude"]
+  },
+  {
+    "slug": "choose-meeting-assistant",
+    "title": "Choosing a Meeting Assistant",
+    "description": "What to check when comparing AI meeting notes, transcription and summary tools for individuals and teams.",
+    "date": "2026-12-27",
+    "intro": "Meeting assistants record or transcribe conversations and produce summaries and action items. They can save note-taking time, but language support, consent rules and storage limits matter just as much as AI summaries.",
+    "sections": [
+      {
+        "heading": "Check language and accent support",
+        "paragraphs": ["If your meetings are in Hindi, another Indian language, or a mix of languages and English, check the official list of supported transcription languages. Accuracy can vary with accents, background noise and multiple speakers."],
+        "bullets": ["Listed transcription languages", "Speaker identification", "Support for mixed-language speech"]
+      },
+      {
+        "heading": "Understand recording limits",
+        "paragraphs": ["Many tools limit recording length, transcription minutes or storage by plan. Look for these numbers on the official pricing page and compare them with the length and number of meetings you actually hold."],
+        "bullets": ["Minutes included each month", "Maximum length per meeting", "Storage and export options"]
+      },
+      {
+        "heading": "Ask about consent and privacy",
+        "paragraphs": ["Recording a meeting usually requires clear consent from everyone present. Check where recordings and transcripts are stored, who can access them and whether they are used for model training."],
+        "bullets": ["Tell participants before recording", "Check retention and deletion settings", "Review team admin controls"]
+      },
+      {
+        "heading": "Compare the output you actually need",
+        "paragraphs": ["Some tools focus on verbatim transcripts, while others emphasise summaries, tasks or CRM updates. Choose based on the output that fits your workflow, not on the longest feature list."]
+      }
+    ],
+    "related_products": ["descript", "notion"],
+    "related_comparisons": []
+  },
+  {
+    "slug": "website-builder-checklist",
+    "title": "Website Builder Checklist",
+    "description": "A simple way to compare website builders and hosting platforms by cost, flexibility, domains and long-term maintenance.",
+    "date": "2026-12-27",
+    "intro": "A website builder should match how much control you want, how soon you need to launch and how you plan to grow. Use this checklist to compare platforms before committing to a long billing term.",
+    "sections": [
+      {
+        "heading": "Free plan versus custom domain",
+        "paragraphs": ["Free plans often use a provider subdomain and may show ads. If you want a professional address such as yourname.com, check whether a custom domain is included and for how long."],
+        "bullets": ["Subdomain on free plans", "Custom domain availability and renewal price", "Ads on free sites"]
+      },
+      {
+        "heading": "Hosting, SSL and maintenance",
+        "paragraphs": ["Managed platforms include hosting, security updates and SSL certificates in the plan. If you use self-hosted software instead, you must handle updates, backups and security yourself."],
+        "bullets": ["SSL certificate included", "Backups and restore options", "Who manages software updates"]
+      },
+      {
+        "heading": "Themes, plugins and flexibility",
+        "paragraphs": ["Check which design tools and plugins are available on the plan you are considering. Some features, such as installing plugins or removing branding, require a paid tier."],
+        "bullets": ["Theme and template quality", "Plugin support and any restrictions", "Mobile responsiveness of templates"]
+      },
+      {
+        "heading": "Total cost over two years",
+        "paragraphs": ["A low introductory monthly rate can increase at renewal. Read the pricing terms for renewal rates, transaction fees if you sell online, and domain renewal costs before choosing."]
+      }
+    ],
+    "related_products": ["wordpress-com", "cloudflare"],
+    "related_comparisons": []
+  },
+  {
+    "slug": "beginners-guide-to-ai-tools",
+    "title": "Beginner's Guide to AI Tools",
+    "description": "Plain-language basics for understanding AI tools, writing better prompts and staying safe with your data.",
+    "date": "2026-12-27",
+    "intro": "AI tools are software that can generate text, images, summaries or code from instructions. You do not need a technical background to use them well, but a few habits will help you get useful results safely.",
+    "sections": [
+      {
+        "heading": "Start with one clear task",
+        "paragraphs": ["Pick a small, repeatable job such as summarising a document, drafting an email or outlining a lesson. Testing one tool on one real task is more useful than trying ten tools at once."]
+      },
+      {
+        "heading": "Write specific instructions",
+        "paragraphs": ["Good instructions include the audience, desired format, length and tone. Ask for a draft rather than a final answer, then review and edit it yourself."],
+        "bullets": ["Say who the text is for", "State the format: bullet points, table or short paragraphs", "Ask for sources or clarify uncertainty where relevant"]
+      },
+      {
+        "heading": "Always verify important facts",
+        "paragraphs": ["AI output can be wrong or outdated. Check dates, prices, names, legal or medical details and any numbers against reliable sources before publishing or acting on them."]
+      },
+      {
+        "heading": "Protect private information",
+        "paragraphs": ["Avoid pasting passwords, bank details, identity numbers, confidential client data or private personal information into any online tool. Review privacy settings before uploading files."]
+      },
+      {
+        "heading": "Understand costs before subscribing",
+        "paragraphs": ["Many tools have free tiers that are enough for occasional use. Check usage limits, currency, renewal dates and cancellation steps before entering card details."]
+      }
+    ],
+    "related_products": ["chatgpt", "claude", "notion"],
+    "related_comparisons": ["chatgpt-vs-claude"]
+  },
+  {
+    "slug": "how-to-check-ai-tool-pricing",
+    "title": "How to Check AI Tool Pricing Without Surprises",
+    "description": "A step-by-step method for verifying software prices, usage limits, renewal terms and credit systems.",
+    "date": "2026-12-27",
+    "intro": "Software pricing changes often, and displayed prices can depend on your country, currency and billing date. This guide shows how to verify what you will actually pay.",
+    "sections": [
+      {
+        "heading": "Use the official pricing page",
+        "paragraphs": ["Start with the product's own pricing page rather than a third-party summary. Record the date you checked, the currency shown and whether tax is included."]
+      },
+      {
+        "heading": "Identify the billing unit",
+        "paragraphs": ["Some tools charge per user, some per task, some per credit and some per minute of media. Find the unit that matches your usage before comparing two prices."],
+        "bullets": ["Per seat or per user per month", "Monthly tasks or AI credits", "Media minutes, storage or API calls"]
+      },
+      {
+        "heading": "Check what happens at the limit",
+        "paragraphs": ["Read whether your work pauses when you reach the allowance or whether extra usage is billed automatically. Turn off overage billing if you want a fixed monthly spend."]
+      },
+      {
+        "heading": "Check renewal and cancellation rules",
+        "paragraphs": ["Note the renewal date, whether annual plans renew at a higher rate, and how to cancel. Set a reminder a few days before renewal if you are testing a paid plan."]
+      }
+    ],
+    "related_products": ["zapier", "descript", "ideogram"],
+    "related_comparisons": []
+  },
+  {
+    "slug": "ai-tools-for-indian-users",
+    "title": "Using AI Tools from India: Practical Checks",
+    "description": "What Indian readers should check about INR billing, local payment methods, language support and data before choosing a tool.",
+    "date": "2026-12-27",
+    "intro": "Many global AI tools are usable from India, but displayed prices, payment options and supported languages can differ. Here are practical checks to make before subscribing.",
+    "sections": [
+      {
+        "heading": "Check the currency and payment method",
+        "paragraphs": ["Some official pages display INR pricing for India, while others bill in USD and leave conversion to your bank. Check whether the tool accepts your card, UPI or other local payment methods, and whether currency conversion fees apply."],
+        "bullets": ["INR price shown on the official page", "USD billing with bank conversion", "Local payment methods and refund rules"]
+      },
+      {
+        "heading": "Look for India-specific plans",
+        "paragraphs": ["A few products publish separate India-only plans. Compare the features carefully, because an India plan may differ from the global plan in limits or availability."]
+      },
+      {
+        "heading": "Check Indian language support",
+        "paragraphs": ["If you work in Hindi or another Indian language, check the official language list for transcription, translation or voice features. Do not assume that every tool supports every language."]
+      },
+      {
+        "heading": "Review tax and invoices",
+        "paragraphs": ["Check whether listed prices exclude tax and whether you can get a GST-compliant invoice if you are buying for a business. Keep receipts for record-keeping."]
+      }
+    ],
+    "related_products": ["chatgpt", "grammarly", "descript"],
+    "related_comparisons": []
+  }
+]

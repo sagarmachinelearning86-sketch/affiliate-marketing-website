@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sagarmachinelearning86-sketch.github.io/affiliate-marketing-website/sitemap.xml

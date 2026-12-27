@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "ai-writing",
+    "name": "AI Writing Tools",
+    "short": "Writing assistants, proofreading and document helpers.",
+    "intro": "Tools that help you draft, rewrite, proofread and structure text. Compare free limits, writing features and pricing before choosing one.",
+    "icon": "✍️"
+  },
+  {
+    "slug": "ai-image-video",
+    "name": "AI Image and Video Tools",
+    "short": "Image generation, design, editing and video workflows.",
+    "intro": "Create images, edit video and audio, or produce visual content with AI-assisted tools. Check export limits, credits and usage rights on official sites.",
+    "icon": "🎨"
+  },
+  {
+    "slug": "ai-productivity",
+    "name": "AI Productivity Tools",
+    "short": "Workspaces, notes and planning with AI assistance.",
+    "intro": "Organise projects, notes and team knowledge in one place, with AI features built into the workspace.",
+    "icon": "📋"
+  },
+  {
+    "slug": "ai-automation",
+    "name": "AI Automation Tools",
+    "short": "Connect apps and automate repeated tasks.",
+    "intro": "Link your apps and run repeated workflows automatically. Look closely at task allowances and per-task costs.",
+    "icon": "⚙️"
+  },
+  {
+    "slug": "website-hosting",
+    "name": "Website Builders and Hosting",
+    "short": "Build and publish websites, blogs and online stores.",
+    "intro": "Managed website platforms that combine site building, hosting, themes and publishing tools.",
+    "icon": "🌐"
+  },
+  {
+    "slug": "business-marketing",
+    "name": "Business and Marketing Software",
+    "short": "CRM, marketing, sales and customer tools.",
+    "intro": "Software for managing contacts, campaigns, content and customer relationships. Many tools offer free starters and paid tiers.",
+    "icon": "📈"
+  },
+  {
+    "slug": "digital-services",
+    "name": "Other Useful Digital Services",
+    "short": "Developer platforms, infrastructure and online utilities.",
+    "intro": "Practical digital services such as edge networks, DNS, hosting infrastructure and free-tier developer platforms.",
+    "icon": "🧰"
+  }
+]

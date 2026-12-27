@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "chatgpt-vs-claude",
+    "title": "ChatGPT vs Claude: How to Choose Between Them",
+    "description": "A factual comparison of ChatGPT and Claude using official feature lists and prices verified on 2026-12-27.",
+    "date": "2026-12-27",
+    "intro": "ChatGPT and Claude are both general-purpose AI assistants for writing, research and document work. They overlap in many areas, so the best choice depends on pricing in your region, usage limits and the workflows you use most.",
+    "products": ["chatgpt", "claude"],
+    "table": [
+      ["Aspect", "ChatGPT", "Claude"],
+      ["Free plan", "Free tier listed with unlimited text chats subject to abuse guardrails and limited tools", "Free plan listed with limited usage every 5 hours and every week"],
+      ["Entry paid plan", "Go ₹399/month; Plus ₹1,999/month (INR shown for this region)", "Pro $20/month, or $17/month billed annually (USD, excluding tax)"],
+      ["Higher plans", "Pro from ₹10,699/month; Business and Enterprise listed", "Max $100/month; Ultra $200/month; Team and Enterprise listed"],
+      ["Document outputs", "Canvas, projects and scheduled tasks listed", "Artifacts, Docs, Sheets, Slides and Whiteboards listed"],
+      ["Coding tools", "Codex access, limited on Free and expanded on paid plans", "Claude Code included in paid plans"],
+      ["Voice", "Voice chats and voice with live video on higher plans", "Voice mode listed across plans"]
+    ],
+    "sections": [
+      {
+        "heading": "Pricing and currency",
+        "paragraphs": ["On 2026-12-27, OpenAI's pricing page showed INR prices for this region, including a ₹399/month Go tier and a ₹1,999/month Plus tier. Anthropic's pricing page showed USD prices, starting at $20/month for Pro, excluding applicable tax. Your region may show different amounts, so verify both official pages on the day you decide."]
+      },
+      {
+        "heading": "Writing and document workflows",
+        "paragraphs": ["Both official pages describe document-style creation and project organisation. Claude's page specifically lists Artifacts, Docs, Sheets, Slides and Whiteboards, while ChatGPT's page lists Canvas, Projects and scheduled tasks. Try both free tiers with your own documents rather than relying on feature names alone."]
+      },
+      {
+        "heading": "Usage limits",
+        "paragraphs": ["Both providers apply usage limits even on paid plans. Claude's page describes rolling five-hour windows plus weekly limits; ChatGPT's page lists expanded access by tier with limits that apply. Heavy users should compare limits carefully before choosing a higher tier."]
+      }
+    ],
+    "verdict": "If you see INR pricing and want a broad everyday assistant, start with ChatGPT's free tier and compare Go or Plus against your usage. If you work heavily with structured documents and want a USD-priced Pro plan, compare Claude's free tier side by side. We have not personally tested either product; verify features and prices on the official pages."
+  },
+  {
+    "slug": "ideogram-vs-descript",
+    "title": "Ideogram vs Descript: Image Creation vs Video Editing",
+    "description": "Understand what Ideogram and Descript each do best, how their credit and media limits work, and which fits your workflow.",
+    "date": "2026-12-27",
+    "intro": "Ideogram and Descript are both creative AI tools, but they solve different problems. Ideogram focuses on generating and editing images, while Descript focuses on editing video and audio through text. Comparing their billing units is the fastest way to decide.",
+    "products": ["ideogram", "descript"],
+    "table": [
+      ["Aspect", "Ideogram", "Descript"],
+      ["Primary job", "AI image generation, editing, background removal and SVG output", "Text-based video and audio editing, transcription and recording"],
+      ["Free option", "Credit packs from $10 with no subscription; no free subscription plan listed", "Free $0 plan with 60 media minutes and 100 one-time AI credits"],
+      ["Entry paid plan", "Plus $20/month with $24 in monthly credits", "Hobbyist $24/month or $16/month annual, with 10 media hours/month and 400 AI credits"],
+      ["Mid tier", "Pro $60/month with $75 in credits; Max $125/month with $160 in credits", "Creator $35/month or $24/month annual, with 30 media hours and 800 AI credits"],
+      ["Billing unit", "Credits per generation, varying by model and quality", "Media hours and AI credits per editor, with top-ups available"],
+      ["Languages", "Not centred on speech; visual generation tools", "Multi-language transcription including Hindi listed"]
+    ],
+    "sections": [
+      {
+        "heading": "Choose by task, not by price",
+        "paragraphs": ["If you need post images, logos, product visuals or SVG assets, Ideogram is the closer match. If you record podcasts, lessons, demos or talking-head videos and want to edit by editing text, Descript is the closer match. Using either tool for the other's main job usually leads to frustration."]
+      },
+      {
+        "heading": "Understand the usage meters",
+        "paragraphs": ["Ideogram charges credits that vary by model and rendering quality, and unused subscription priority credits expire each cycle. Descript counts imported or recorded media hours plus AI credits. Estimate your monthly volume before comparing headline prices."]
+      },
+      {
+        "heading": "Watch currency and tax",
+        "paragraphs": ["Both pricing pages shown on 2026-12-27 were in US dollars and excluded tax. Your bank may add a currency conversion fee for cards issued in India."]
+      }
+    ],
+    "verdict": "Pick Ideogram if your main need is generating images and you want flexible credit packs. Pick Descript if your main need is transcript-based video or audio editing and multilingual transcription. Verify current credits, media hours and prices on the official pages before subscribing."
+  },
+  {
+    "slug": "notion-vs-zapier",
+    "title": "Notion vs Zapier: Workspace vs Automation",
+    "description": "How a connected workspace and an automation platform differ, and when you may need one or both.",
+    "date": "2026-12-27",
+    "intro": "Notion and Zapier are often mentioned together, but they are not direct substitutes. Notion is a place to store and organise work; Zapier moves information between apps automatically.",
+    "products": ["notion", "zapier"],
+    "table": [
+      ["Aspect", "Notion", "Zapier"],
+      ["Primary job", "Documents, wikis, databases, projects and team knowledge", "Automated workflows across apps (Zaps) and AI agent connections"],
+      ["Free plan", "Free $0 per seat with limited block storage and 7-day page history", "Free $0 with 100 tasks/month and two-step Zaps"],
+      ["Paid entry", "Plus $10/seat/month billed monthly", "Professional from $19.99/month annual-equivalent for 750 tasks"],
+      ["Team plan", "Business $20/seat/month billed monthly with AI credits and SSO", "Team from $69.00/month annual-equivalent for 2,000 tasks and 25 users"],
+      ["AI features", "Notion Agent, Notetaker, Enterprise Search and AI credits on higher plans", "AI by Zapier steps, Copilot and Zapier MCP"],
+      ["Main limit to watch", "Per-seat cost and monthly AI credits", "Monthly task volume and overage settings"]
+    ],
+    "sections": [
+      {
+        "heading": "What Notion does",
+        "paragraphs": ["Notion keeps notes, tasks, databases and team pages together. Its official pricing page lists publishing pages to the web, custom sites, charts, forms, offline access and AI features that vary by plan."]
+      },
+      {
+        "heading": "What Zapier does",
+        "paragraphs": ["Zapier connects apps so a trigger in one app can run actions in others. Its official pricing page explains that paid plans combine a plan level with a task tier, and that successful actions use tasks from a shared monthly allowance."]
+      },
+      {
+        "heading": "Do you need both?",
+        "paragraphs": ["Many people start with one tool. Use Notion alone if your main goal is organising information. Add Zapier when you find yourself repeatedly copying the same data between apps. Notion also has built-in automations and API/webhooks on higher plans, which may be enough for simple cases."]
+      }
+    ],
+    "verdict": "Choose Notion for organisation and documentation. Choose Zapier when you need cross-app automation. If your workflows grow, the two can work side by side, but budget for both seat costs and task volumes separately."
+  }
+]
