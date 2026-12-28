@@ -36,7 +36,7 @@ Then visit `http://localhost:8000`.
 - Never invent prices, discounts, ratings, testimonials or product claims.
 - Every price block must show a verification date and link to the official pricing page.
 - Do not claim to have personally tested a product unless that is true.
-- `data/site.json` currently contains a **placeholder contact email** (`contact@example.com`). Replace it with a real address before using the contact page for public enquiries.
+- The contact email is `Sagar.machine.learning.86@gmail.com`, configured in `data/site.json` (`contact_email`). Change it there and rebuild so the contact and privacy pages stay in sync.
 
 ## Enable affiliate links later
 
